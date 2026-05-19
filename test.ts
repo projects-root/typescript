@@ -1,0 +1,1 @@
+//This folder contains all practices related to TypeScript
